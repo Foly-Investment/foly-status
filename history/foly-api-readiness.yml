@@ -1,7 +1,7 @@
 url: https://api.foly.app/healthz/ready
 status: up
 code: 200
-responseTime: 557
-lastUpdated: 2026-12-14T10:32:49.827Z
+responseTime: 702
+lastUpdated: 2026-12-15T16:30:32.604Z
 startTime: 2026-10-02T19:08:40.085Z
 generator: Upptime <https://github.com/upptime/upptime>
